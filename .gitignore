@@ -4,3 +4,4 @@ logs/
 shots/*
 !shots/history/
 dist/
+media/
